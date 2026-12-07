@@ -1,20 +1,20 @@
 {
-  "format": 1,
-  "models": [
+  "format" : 1,
+  "models" : [
     {
-      "id": "people",
-      "name": "people-v1",
-      "version": 1,
-      "format": "onnx-people-1",
-      "bytes": 3659407,
-      "sha256": "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
-      "sig": "",
-      "url": "/models/people-v1.onnx",
-      "mirror": "https://github.com/safepathfilter-pixel/nativ-batuach-releases/releases/download/model-people-v1/people-v1.onnx",
-      "idle_seconds": 300,
-      "thresholds": {
-        "person": 0.35
-      }
+      "bytes" : 3659407,
+      "format" : "onnx-people-1",
+      "id" : "people",
+      "idle_seconds" : 300,
+      "mirror" : "https://github.com/safepathfilter-pixel/nativ-batuach-releases/releases/download/model-people-v1/people-v1.onnx",
+      "name" : "people-v1",
+      "sha256" : "c789161ed43c8269fcd4e67c67eeeb4e80c622da2eb296a20bc6007bd18a0b7d",
+      "sig" : "92d1630b2b2fb55da20a857f4dc0806288ed3f65f89dc02f78d14d076ba8aac8b4d871da70a22bb1fdc29286eb7607f05c63cc2c083ccb8a5a910957761bd00c",
+      "thresholds" : {
+        "person" : 0.34999999999999998
+      },
+      "url" : "/models/people-v1.onnx",
+      "version" : 1
     }
   ]
 }
